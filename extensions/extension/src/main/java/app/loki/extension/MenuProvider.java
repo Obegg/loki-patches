@@ -40,6 +40,7 @@ public final class MenuProvider extends ContentProvider {
         LokiLog.recordCrashes();
         LokiSwitches.installAmoled(getContext());
         LokiSwitches.installMaterialYou(getContext());
+        PhotosAmoled.install(getContext());
         // The menu takes the app's own light or dark, read from the app's screens as they open.
         HostTheme.install(getContext());
         // A provider is created while the app is still in the background, and Android drops or throttles
